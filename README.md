@@ -1,5 +1,12 @@
 # DOS Convergence Analysis
 
+## Highlights
+
+- Validated numerical-quality analysis across **2,046 NOMAD reference calculations** (148/161-material production run converged, 13 flagged)
+- **30 automated tests + CI pipeline** ensuring reproducibility of every result
+- Reproduces and extends published results from the MADAS paper (Kuban, Rigamonti & Draxl, *Digital Discovery*, 2024)
+- End-to-end workflow: data retrieval -> processing -> statistical validation -> visualization
+
 ![DOS-similarity heatmap for AgKO3, sorted by row similarity: the blocks along the diagonal show which numerical settings give a converged density of states](results/full_run/heatmaps/AgKO3_volume_split_row_sorted.svg)
 
 *Example result (AgKO3): DOS similarity between all 144 calculations, sorted so that groups of converged settings appear as red diagonal blocks. The lower panel shows the k-point count and basis-function count behind each calculation.*
